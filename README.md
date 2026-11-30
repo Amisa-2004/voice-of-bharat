@@ -2,7 +2,8 @@
 
 AI-powered multilingual civic engagement platform: citizens report problems by **voice or text** in Hindi, English, Odia, Bengali, Tamil or Telugu, and AI-style services categorize, summarize and cluster them into **Heat Topics** for decision makers.
 
-Hackathon prototype - **no backend, no API keys**. Data lives in browser LocalStorage.
+Hackathon prototype - **no backend, no API keys**. Data lives in browser LocalStorage. <br>
+🌐 **Live Website:** https://voice-of-bharat-pi.vercel.app/
 
 ## Features
 - Landing page, citizen dashboard, admin analytics dashboard
@@ -45,3 +46,4 @@ src/
 
 ## Future scope
 Real speech/translation models (Whisper, BERT), Node + MongoDB backend, image evidence upload, official portal integration.
+
